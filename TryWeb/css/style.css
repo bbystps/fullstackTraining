@@ -1,0 +1,315 @@
+:root {
+  --bg-main: #f6f8fb;
+  --bg-blue: #1E90FF;
+  --bg-red: #ff1e1e;
+  --bg-green: #08f000;
+  --bg-white: #ffffff;
+}
+
+body {
+  background-color: var(--bg-main);
+  height: 100vh;
+  margin: 0;
+}
+
+.content {
+  display: flex;
+  flex-direction: row;
+  height: 100%;
+}
+
+.left-content {
+  background-color: var(--bg-white);
+  width: 20%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.upper-left-content {
+  padding: 10px;
+}
+
+.upper-title {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+.title {
+  padding: 10px;
+}
+.main {
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.sub {
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.logo {
+  background-color: rgb(204, 252, 236);
+  padding: 10px;
+  font-size: 24px;
+  font-weight: 900;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.upper-nav {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  height: 200px;
+  padding: 20px;
+}
+
+.upper-nav .active {
+  border: 2px solid rgb(1, 163, 55);
+  border-radius: 5px;
+}
+
+.dashboard, .atheletes, .records {
+  background-color: var(--bg-main);
+  font-size: 18px;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.dashboard:hover, .atheletes:hover, .records:hover{
+  background-color: lightgray;
+  cursor: pointer;
+}
+
+.lower-left-content {
+  height: 200px;
+
+}
+
+.reference-upper {
+  padding: 10px;
+  margin: 5px;
+}
+.reference-title {
+  font-size: 30px;
+}
+
+.reference-lower {
+  padding: 10px;
+
+}
+
+.setting {
+  background-color: aqua;
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+  margin: 5px;
+}
+
+.logout {
+  background-color: aquamarine;
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+  margin: 5px;
+}
+
+.right-content {
+  background-color: var(--bg-main);
+  padding: 20px;
+  width: 75%;
+  height: 100%;
+  display: flex; 
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+  height: 100%;
+}
+
+.right-dashboard {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-main);
+}
+
+.main-dashboard {
+font-size: 30px;
+}
+
+.right-athletes {
+  height: 15%;
+  display: flex;
+  flex-direction: row;
+  justify-content:space-between;
+  gap: 20px;
+  width: 100%;
+}
+
+.card {
+  background-color: var(--bg-white);
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  justify-content: space-between;
+  padding: 10px;
+  border: 1px solid rgb(226, 226, 226);
+}
+.card-head {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+}
+.card-head-title {
+  font-size: 16px;
+  font-weight: 600;
+}
+.card-head-banner {
+  font-size: 14px;
+  font-weight: 400;
+  padding: 10px;
+  border-radius: 20px;
+  color: var(--bg-white);
+}
+.card-count  {
+  font-size: 30px;
+  font-weight: 800;
+  padding: 10px;
+  width: 100%;
+  text-align: left;
+}
+.card-sub-title {
+  font-size: 12px;
+  font-weight: 400;
+  width: 100%;
+  text-align: left;
+  padding-top: 10px;
+  border-top: 1px dashed gray;
+}
+.background-blue {
+  background-color: var(--bg-blue);
+}
+.background-red {
+  background-color: var(--bg-red);
+}
+.background-green {
+  background-color: var(--bg-green);
+}
+
+.registered-athletes-head {
+  display: flex;
+  flex-direction: row;
+}
+
+
+.recent-readings {
+  height: 75%;
+  display: flex;
+  flex-direction: row;
+  border-radius: 10px;
+}
+.table {
+  width: 60%;
+  background-color: var(--bg-white);
+  padding: 5px;
+  margin-right: 20px;
+  border-radius: 10px;
+}
+
+.table-header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+}
+.table-header-title {
+  font-size: 20px;
+  font-weight: 800;
+}
+table-header-sub {
+  font-size: 12px;
+  font-weight: 400;
+}
+.table-header-button button{
+  background-color: var(--bg-blue);
+  color: var(--bg-white);
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+table {
+  width: 100%;
+  border: 1px solid rgb(212, 212, 212);
+  border-radius: 10px;
+}
+th {
+  background-color: var(--bg-main);
+}
+th, td {
+  text-align: left;
+  padding: 8px;
+}
+tr:nth-child(even){background-color: #f2f2f2;}
+tr:hover {background-color: #ddd;}
+
+.summary {
+  background-color: var(--bg-white);
+  width: 40%;
+}
+.summary-a1 {
+  height: 10%;
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+}
+
+.summary-a11 {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.summary-a2 {
+  height: 40%;
+  background-color: azure;
+  margin: 10px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  
+}
+
+.summary-a3 {
+  height: 30%;
+  background-color: azure;
+  margin: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 10px;
+
+}
+
+
+/* using ID on css - use # */
+#button-click-me { 
+  background-color: var(--bg-blue);
+  color: var(--bg-white);
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
